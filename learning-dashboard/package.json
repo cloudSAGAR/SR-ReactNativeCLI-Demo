@@ -1,0 +1,20 @@
+{
+  "name": "ai-react-native-learning-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --serve",
+    "build": "node prepare.mjs && tsc --noEmit && node build.mjs",
+    "preview": "node build.mjs --serve"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.8.3",
+    "esbuild": "^0.28.1"
+  }
+}

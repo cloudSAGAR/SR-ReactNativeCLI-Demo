@@ -1,0 +1,515 @@
+[
+  {
+    "id": 1,
+    "title": "AI Fundamentals",
+    "topics": [
+      {
+        "title": "Artificial intelligence",
+        "what": "AI systems perform tasks associated with human intelligence, such as recognizing patterns.",
+        "why": "Apply artificial intelligence deliberately when working on the React Native lab.",
+        "example": "A classifier can group tutorial feedback by topic.",
+        "exercise": "Identify one task in the app that needs no AI.",
+        "question": "When is a fixed rule sufficient?",
+        "answer": "When the behavior can be specified deterministically."
+      },
+      {
+        "title": "Generative AI",
+        "what": "Generative models produce new content based on patterns learned during training.",
+        "why": "Apply generative ai deliberately when working on the React Native lab.",
+        "example": "A model can draft a learning explanation for a component.",
+        "exercise": "Draft a brief explanation of useState and verify it.",
+        "question": "Does generated text guarantee correctness?",
+        "answer": "No, verify important claims."
+      },
+      {
+        "title": "Large language models",
+        "what": "An LLM predicts sequences of tokens from the context it receives.",
+        "why": "Apply large language models deliberately when working on the React Native lab.",
+        "example": "A model can continue a prompt about SearchScreen.",
+        "exercise": "Compare a vague and specific prompt.",
+        "question": "What influences the next token?",
+        "answer": "The available context and model parameters."
+      },
+      {
+        "title": "Response generation",
+        "what": "A model generates tokens iteratively until it stops or reaches a limit.",
+        "why": "Apply response generation deliberately when working on the React Native lab.",
+        "example": "A long explanation can end before its summary.",
+        "exercise": "Ask for a three-point explanation and inspect it.",
+        "question": "Does the model write the whole answer in one step?",
+        "answer": "It generates a sequence of tokens."
+      },
+      {
+        "title": "Tokens and context",
+        "what": "Tokens are pieces of text; a context window limits the information available at once.",
+        "why": "Apply tokens and context deliberately when working on the React Native lab.",
+        "example": "A long component may crowd out earlier instructions.",
+        "exercise": "Summarize a component before asking a focused question.",
+        "question": "Is a token always a word?",
+        "answer": "No, tokens can be word parts or punctuation."
+      },
+      {
+        "title": "Temperature",
+        "what": "Temperature influences variation in sampled output where supported.",
+        "why": "Apply temperature deliberately when working on the React Native lab.",
+        "example": "A low setting can make explanations more consistent.",
+        "exercise": "Compare two responses to the same prompt if settings are available.",
+        "question": "Does low temperature guarantee accuracy?",
+        "answer": "No."
+      },
+      {
+        "title": "Hallucinations",
+        "what": "A model can generate plausible statements that are false.",
+        "why": "Apply hallucinations deliberately when working on the React Native lab.",
+        "example": "It might name a hook that does not exist in the project.",
+        "exercise": "Check every referenced file in an example response.",
+        "question": "How do you verify a claimed file?",
+        "answer": "Inspect the repository."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Prompt Engineering",
+    "topics": [
+      {
+        "title": "Prompt structure",
+        "what": "A useful prompt states the task, context, constraints and expected output.",
+        "why": "Apply prompt structure deliberately when working on the React Native lab.",
+        "example": "Explain SearchScreen in three bullets without editing files.",
+        "exercise": "Write a prompt with those four elements.",
+        "question": "What makes the output measurable?",
+        "answer": "A specific requested format or outcome."
+      },
+      {
+        "title": "Context and constraints",
+        "what": "Relevant context narrows the problem and constraints define boundaries.",
+        "why": "Apply context and constraints deliberately when working on the React Native lab.",
+        "example": "Ask to preserve existing tab behavior.",
+        "exercise": "Add a no-new-dependencies constraint to a prompt.",
+        "question": "Why limit context?",
+        "answer": "To keep the request focused."
+      },
+      {
+        "title": "Role prompting",
+        "what": "A role can establish perspective and audience.",
+        "why": "Apply role prompting deliberately when working on the React Native lab.",
+        "example": "Ask for an explanation from a React Native mentor to an Android engineer.",
+        "exercise": "Rewrite a prompt for a beginner audience.",
+        "question": "Does a role guarantee correctness?",
+        "answer": "No, validate the answer."
+      },
+      {
+        "title": "Few-shot examples",
+        "what": "Examples demonstrate a desired input and output pattern.",
+        "why": "Apply few-shot examples deliberately when working on the React Native lab.",
+        "example": "Provide one sample task card before requesting another.",
+        "exercise": "Write two sample cards and request a third.",
+        "question": "What does an example communicate?",
+        "answer": "The desired pattern and format."
+      },
+      {
+        "title": "Structured outputs",
+        "what": "A defined schema helps make responses predictable.",
+        "why": "Apply structured outputs deliberately when working on the React Native lab.",
+        "example": "Request JSON with title, objective and exercise fields.",
+        "exercise": "Define a small schema and validate an example.",
+        "question": "What if a field is missing?",
+        "answer": "Validate and handle the missing value."
+      },
+      {
+        "title": "Iteration",
+        "what": "Refine a prompt using observed shortcomings in the response.",
+        "why": "Apply iteration deliberately when working on the React Native lab.",
+        "example": "Ask for a shorter explanation after an overly long answer.",
+        "exercise": "Record a first prompt and one revision.",
+        "question": "What evidence guides revision?",
+        "answer": "The actual response and unmet criteria."
+      },
+      {
+        "title": "Prompt evaluation",
+        "what": "Evaluate a response against criteria such as correctness and relevance.",
+        "why": "Apply prompt evaluation deliberately when working on the React Native lab.",
+        "example": "Check whether a proposed test covers the empty search state.",
+        "exercise": "Score two sample prompts against the same criteria.",
+        "question": "Why use consistent criteria?",
+        "answer": "To make comparisons meaningful."
+      },
+      {
+        "title": "Good and bad prompts",
+        "what": "Specific prompts make success easier to assess.",
+        "why": "Apply good and bad prompts deliberately when working on the React Native lab.",
+        "example": "Replace 'fix search' with a defined whitespace behavior.",
+        "exercise": "Improve one prompt from U02.",
+        "question": "What is missing from 'fix search'?",
+        "answer": "A symptom and expected behavior."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "AI-Assisted Development",
+    "topics": [
+      {
+        "title": "Explore unfamiliar code",
+        "what": "Use AI to summarize structure, then check the source.",
+        "why": "Apply explore unfamiliar code deliberately when working on the React Native lab.",
+        "example": "Map App.tsx to its four screens.",
+        "exercise": "Draw the current tab flow.",
+        "question": "What verifies the map?",
+        "answer": "The actual imports and render logic."
+      },
+      {
+        "title": "Implementation plans",
+        "what": "Break a change into small steps with acceptance checks.",
+        "why": "Apply implementation plans deliberately when working on the React Native lab.",
+        "example": "Plan a training tab before editing the app.",
+        "exercise": "Draft three steps and dependencies.",
+        "question": "What should precede feature work?",
+        "answer": "An approved specification."
+      },
+      {
+        "title": "Code generation",
+        "what": "Generated code is a proposal that needs review and testing.",
+        "why": "Apply code generation deliberately when working on the React Native lab.",
+        "example": "Review a proposed counter update.",
+        "exercise": "Compare a suggestion with the existing component.",
+        "question": "Who owns the decision?",
+        "answer": "The developer."
+      },
+      {
+        "title": "Debugging",
+        "what": "Reproduce a symptom before changing code.",
+        "why": "Apply debugging deliberately when working on the React Native lab.",
+        "example": "Describe the inputs that produce an empty search.",
+        "exercise": "Write reproduction steps for one observed issue.",
+        "question": "Why reproduce first?",
+        "answer": "To confirm the issue and verify the fix."
+      },
+      {
+        "title": "Code review",
+        "what": "Review behavior, clarity and test coverage of a change.",
+        "why": "Apply code review deliberately when working on the React Native lab.",
+        "example": "Check that a changed filter preserves existing matches.",
+        "exercise": "Write one actionable review comment.",
+        "question": "What makes feedback useful?",
+        "answer": "A specific observation and impact."
+      },
+      {
+        "title": "Refactoring",
+        "what": "Refactoring improves structure while preserving behavior.",
+        "why": "Apply refactoring deliberately when working on the React Native lab.",
+        "example": "Extract repeated presentation logic into a component.",
+        "exercise": "Identify duplication and describe a small extraction.",
+        "question": "Should behavior change?",
+        "answer": "No, preserve observable behavior."
+      },
+      {
+        "title": "Testing with AI",
+        "what": "AI can suggest cases; developers confirm assertions and execute tests.",
+        "why": "Apply testing with ai deliberately when working on the React Native lab.",
+        "example": "Propose tests for a blank search and a matching search.",
+        "exercise": "List inputs and expected results.",
+        "question": "Does a generated test prove success?",
+        "answer": "Only execution provides a result."
+      },
+      {
+        "title": "Validate generated code",
+        "what": "Check suggestions against types, source and test outcomes.",
+        "why": "Apply validate generated code deliberately when working on the React Native lab.",
+        "example": "Confirm a proposed prop exists in the component interface.",
+        "exercise": "Evaluate one suggestion and record your decision.",
+        "question": "What should be recorded?",
+        "answer": "The decision and validation evidence."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "React Native Engineering",
+    "topics": [
+      {
+        "title": "Architecture",
+        "what": "React Native renders native UI from React components.",
+        "why": "Apply architecture deliberately when working on the React Native lab.",
+        "example": "App.tsx chooses a screen using state.",
+        "exercise": "Trace a tab selection through App and TabBar.",
+        "question": "Where is the selected tab held?",
+        "answer": "In App state."
+      },
+      {
+        "title": "Components and props",
+        "what": "Components accept props to configure reusable UI.",
+        "why": "Apply components and props deliberately when working on the React Native lab.",
+        "example": "Header receives activeTab.",
+        "exercise": "Describe the props for a reusable card.",
+        "question": "Are props owned by the child?",
+        "answer": "They are supplied by the parent."
+      },
+      {
+        "title": "State and hooks",
+        "what": "useState holds values across renders and its setter schedules updates.",
+        "why": "Apply state and hooks deliberately when working on the React Native lab.",
+        "example": "BasicScreen stores a counter.",
+        "exercise": "Explain the counter update flow.",
+        "question": "Does setting state immediately change the current render value?",
+        "answer": "No, it schedules a render."
+      },
+      {
+        "title": "Navigation",
+        "what": "Navigation selects which screen the user sees.",
+        "why": "Apply navigation deliberately when working on the React Native lab.",
+        "example": "This app switches screens with local tab state.",
+        "exercise": "Trace Search selection from TabBar to App.",
+        "question": "What selects the screen?",
+        "answer": "The activeTab state."
+      },
+      {
+        "title": "API integration",
+        "what": "An API client exchanges data with a service and exposes loading and error states.",
+        "why": "Apply api integration deliberately when working on the React Native lab.",
+        "example": "A future data screen could render loading, success and failure.",
+        "exercise": "Sketch the three UI states.",
+        "question": "What should failure show?",
+        "answer": "A useful message and appropriate retry option."
+      },
+      {
+        "title": "TypeScript",
+        "what": "Types describe expected values and catch mismatches during development.",
+        "why": "Apply typescript deliberately when working on the React Native lab.",
+        "example": "HeaderProps describes activeTab.",
+        "exercise": "Propose a union for the four tab names.",
+        "question": "What does a union constrain?",
+        "answer": "The allowed values."
+      },
+      {
+        "title": "Error handling",
+        "what": "A UI should handle expected failures with understandable feedback.",
+        "why": "Apply error handling deliberately when working on the React Native lab.",
+        "example": "A failed data request can show a retry action.",
+        "exercise": "Describe an error state for a hypothetical request.",
+        "question": "What is a useful error message?",
+        "answer": "One that explains the next action."
+      },
+      {
+        "title": "Performance",
+        "what": "Measure rendering cost before optimizing.",
+        "why": "Apply performance deliberately when working on the React Native lab.",
+        "example": "FlatList can render long lists incrementally.",
+        "exercise": "Compare the roles of FlatList and ScrollView.",
+        "question": "Which suits a long list?",
+        "answer": "Usually FlatList."
+      },
+      {
+        "title": "Unit testing",
+        "what": "A unit test checks a focused behavior against an expectation.",
+        "why": "Apply unit testing deliberately when working on the React Native lab.",
+        "example": "Test a pure search filter with a matching term.",
+        "exercise": "Write a test case for a blank query.",
+        "question": "What is an assertion?",
+        "answer": "A check of expected behavior."
+      },
+      {
+        "title": "Platform differences",
+        "what": "iOS and Android may differ in layout, behavior and native controls.",
+        "why": "Apply platform differences deliberately when working on the React Native lab.",
+        "example": "Verify a modal on both platforms.",
+        "exercise": "List one interaction to check on each platform.",
+        "question": "Why test both?",
+        "answer": "Native behavior may differ."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "AI Integration in React Native",
+    "topics": [
+      {
+        "title": "LLM APIs",
+        "what": "An app can request generated responses through an application service.",
+        "why": "Apply llm apis deliberately when working on the React Native lab.",
+        "example": "A learning assistant could request an explanation.",
+        "exercise": "Sketch a request and response without live calls.",
+        "question": "What does the UI need from a response?",
+        "answer": "The content and request state."
+      },
+      {
+        "title": "Service architecture",
+        "what": "A service layer separates request logic from presentation.",
+        "why": "Apply service architecture deliberately when working on the React Native lab.",
+        "example": "A screen calls a typed explanation service.",
+        "exercise": "Describe the service interface.",
+        "question": "Why separate the service?",
+        "answer": "To simplify testing and UI code."
+      },
+      {
+        "title": "Prompt management",
+        "what": "Maintain versioned prompt templates for consistent behavior.",
+        "why": "Apply prompt management deliberately when working on the React Native lab.",
+        "example": "A template asks for a short topic explanation.",
+        "exercise": "Draft a template with a topic parameter.",
+        "question": "What does versioning support?",
+        "answer": "Comparing changes over time."
+      },
+      {
+        "title": "Conversation history",
+        "what": "Relevant prior messages can provide context for a new response.",
+        "why": "Apply conversation history deliberately when working on the React Native lab.",
+        "example": "A learning conversation includes the current topic.",
+        "exercise": "Choose which messages are relevant to a follow-up.",
+        "question": "Must every message be sent?",
+        "answer": "No, include relevant context."
+      },
+      {
+        "title": "Context management",
+        "what": "Context selection keeps requests focused within model limits.",
+        "why": "Apply context management deliberately when working on the React Native lab.",
+        "example": "Summarize earlier learning notes before a follow-up.",
+        "exercise": "Write a short context summary.",
+        "question": "Why summarize?",
+        "answer": "To reduce irrelevant context and size."
+      },
+      {
+        "title": "Streaming",
+        "what": "Some services send response fragments as they become available.",
+        "why": "Apply streaming deliberately when working on the React Native lab.",
+        "example": "A text view can append incoming chunks.",
+        "exercise": "Sketch loading and streaming UI states.",
+        "question": "What happens on completion?",
+        "answer": "The UI marks the response finished."
+      },
+      {
+        "title": "Loading and errors",
+        "what": "Request state distinguishes waiting, success and failure.",
+        "why": "Apply loading and errors deliberately when working on the React Native lab.",
+        "example": "A spinner can precede an explanation.",
+        "exercise": "Draw the state transitions.",
+        "question": "What should a failed request display?",
+        "answer": "A clear failure state and retry option."
+      },
+      {
+        "title": "Token usage and cost",
+        "what": "Input and output length influence usage and cost.",
+        "why": "Apply token usage and cost deliberately when working on the React Native lab.",
+        "example": "Long histories can increase request size.",
+        "exercise": "Compare a short prompt with a long history.",
+        "question": "What affects usage?",
+        "answer": "Input and output tokens and provider pricing."
+      },
+      {
+        "title": "Secret management",
+        "what": "Private service credentials should stay outside distributed client code.",
+        "why": "Apply secret management deliberately when working on the React Native lab.",
+        "example": "A mobile app can call an owned backend that holds service credentials.",
+        "exercise": "Draw the app and backend responsibilities.",
+        "question": "Can a bundled credential be treated as private?",
+        "answer": "No."
+      },
+      {
+        "title": "Fallback handling",
+        "what": "A fallback gives users a useful experience when generation is unavailable.",
+        "why": "Apply fallback handling deliberately when working on the React Native lab.",
+        "example": "Show a saved lesson when an explanation cannot load.",
+        "exercise": "Describe an offline learning fallback.",
+        "question": "What should be disclosed?",
+        "answer": "That the saved content is being shown."
+      },
+      {
+        "title": "AI feature testing",
+        "what": "Use deterministic test doubles for predictable UI tests.",
+        "why": "Apply ai feature testing deliberately when working on the React Native lab.",
+        "example": "A fake service can return success or failure.",
+        "exercise": "Plan tests for both responses.",
+        "question": "Why use a test double?",
+        "answer": "To make outcomes repeatable."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Professional Engineering Workflow",
+    "topics": [
+      {
+        "title": "Branches",
+        "what": "A branch isolates related work for review.",
+        "why": "Apply branches deliberately when working on the React Native lab.",
+        "example": "The learning work uses a dedicated feature branch.",
+        "exercise": "Describe the purpose of the learning branch.",
+        "question": "Why use a branch?",
+        "answer": "To isolate and review changes."
+      },
+      {
+        "title": "Commit conventions",
+        "what": "A commit message should describe a focused change.",
+        "why": "Apply commit conventions deliberately when working on the React Native lab.",
+        "example": "A message can say 'Add learning feed data'.",
+        "exercise": "Draft a message for a small change.",
+        "question": "What makes a commit focused?",
+        "answer": "One coherent purpose."
+      },
+      {
+        "title": "Pull requests",
+        "what": "A pull request proposes changes for review.",
+        "why": "Apply pull requests deliberately when working on the React Native lab.",
+        "example": "A PR can link the U06 specification and test results.",
+        "exercise": "Draft a PR summary.",
+        "question": "What evidence helps reviewers?",
+        "answer": "A description, tests and relevant links."
+      },
+      {
+        "title": "Code reviews",
+        "what": "Reviewers examine changes and discuss actionable feedback.",
+        "why": "Apply code reviews deliberately when working on the React Native lab.",
+        "example": "A reviewer can ask for a missing empty-state test.",
+        "exercise": "Write a review point with evidence.",
+        "question": "Is self-review peer approval?",
+        "answer": "No."
+      },
+      {
+        "title": "CI/CD fundamentals",
+        "what": "Automation can build and test changes consistently.",
+        "why": "Apply ci/cd fundamentals deliberately when working on the React Native lab.",
+        "example": "A CI job can run Jest for a proposed change.",
+        "exercise": "List checks for a pull request.",
+        "question": "What does CI automate?",
+        "answer": "Integration checks such as builds and tests."
+      },
+      {
+        "title": "Security reviews",
+        "what": "An authorized reviewer records findings and verification evidence.",
+        "why": "Apply security reviews deliberately when working on the React Native lab.",
+        "example": "U11 tracks the review date and supplied results.",
+        "exercise": "Identify where the external review record belongs.",
+        "question": "Does an absent report establish safety?",
+        "answer": "No, the review remains pending."
+      },
+      {
+        "title": "Regression testing",
+        "what": "Regression tests guard previously working behavior.",
+        "why": "Apply regression testing deliberately when working on the React Native lab.",
+        "example": "A tab-switch test can preserve existing navigation.",
+        "exercise": "Identify a behavior to retest after a change.",
+        "question": "Why rerun old tests?",
+        "answer": "To detect unintended behavior changes."
+      },
+      {
+        "title": "Documentation",
+        "what": "Documentation records decisions and reproducible steps.",
+        "why": "Apply documentation deliberately when working on the React Native lab.",
+        "example": "CLAUDE.md describes the actual project structure.",
+        "exercise": "Compare one documented command with package.json.",
+        "question": "When should docs change?",
+        "answer": "When the documented behavior changes."
+      },
+      {
+        "title": "Release preparation",
+        "what": "A release checklist tracks evidence and remaining decisions.",
+        "why": "Apply release preparation deliberately when working on the React Native lab.",
+        "example": "U15 links the demo, repository and review status.",
+        "exercise": "Draft a submission checklist.",
+        "question": "When is a rating recorded?",
+        "answer": "After the manager provides it."
+      }
+    ]
+  }
+]

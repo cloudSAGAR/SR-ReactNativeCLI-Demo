@@ -1,0 +1,167 @@
+[
+  {
+    "id": "U01",
+    "title": "AI safety rules",
+    "objective": "Explain responsible use of AI in development.",
+    "status": "Ready for Review",
+    "evidence": "Session-based learning document",
+    "dependencies": "None",
+    "location": "docs/pm-requirements/U01-ai-safety.md",
+    "practice": "Write a focused SearchScreen prompt, verify the response against source and record your decision.",
+    "output": "Ten rules and a source-based example drafted. Learner exercise pending."
+  },
+  {
+    "id": "U02",
+    "title": "Good and bad prompts",
+    "objective": "Evaluate prompts for clarity and usefulness.",
+    "status": "In Progress",
+    "evidence": "Prompt examples",
+    "dependencies": "None",
+    "location": "docs/pm-requirements/U02-prompt-engineering.md",
+    "practice": "Compare five vague prompts with specific alternatives.",
+    "output": "A useful prompt names the file, desired behavior and validation."
+  },
+  {
+    "id": "U03",
+    "title": "Five learning points",
+    "objective": "Reflect on five lessons from actual practice.",
+    "status": "Not Started",
+    "evidence": "Pending reflection",
+    "dependencies": "Practice sessions",
+    "location": "docs/pm-requirements/U03-learning-points.md",
+    "practice": "Record five lessons after implementing and testing a change.",
+    "output": "Reflection pending learner input."
+  },
+  {
+    "id": "U04",
+    "title": "Repository and CLAUDE.md",
+    "objective": "Document the real project and assistant workflow.",
+    "status": "In Progress",
+    "evidence": "Local guidance file",
+    "dependencies": "Repository inspection",
+    "location": "CLAUDE.md",
+    "practice": "Compare the documented architecture with App.tsx.",
+    "output": "Root guidance drafted on the learning branch; commit pending."
+  },
+  {
+    "id": "U05",
+    "title": "Course certificate",
+    "objective": "Complete the PM-designated learning course.",
+    "status": "Blocked",
+    "evidence": "Certificate pending",
+    "dependencies": "Course identification and completion",
+    "location": "docs/pm-requirements/U05-course-certificate.md",
+    "practice": "Confirm the required course with the PM.",
+    "output": "No certificate or completion date recorded."
+  },
+  {
+    "id": "U06",
+    "title": "Application specification",
+    "objective": "Define behavior and acceptance criteria before implementation.",
+    "status": "Ready for Review",
+    "evidence": "Draft specification",
+    "dependencies": "Authorized reviewer approval",
+    "location": "docs/pm-requirements/U06-application-specification.md",
+    "practice": "Review the proposed AI Training home tab acceptance criteria.",
+    "output": "Version 0.1 drafted; reviewer approval pending."
+  },
+  {
+    "id": "U07",
+    "title": "Code and prompt history",
+    "objective": "Trace implementation decisions to real prompts.",
+    "status": "Not Started",
+    "evidence": "Prompt history pending",
+    "dependencies": "Approved specification",
+    "location": "docs/pm-requirements/U07-code-and-prompt-history.md",
+    "practice": "Record prompts, accepted suggestions and validation for each change.",
+    "output": "Implementation history will be recorded as work proceeds."
+  },
+  {
+    "id": "U08",
+    "title": "Commits and prompts",
+    "objective": "Connect meaningful commits to prompts and decisions.",
+    "status": "Not Started",
+    "evidence": "Commit references pending",
+    "dependencies": "Explicit commit approval",
+    "location": "docs/pm-requirements/U08-commits-and-prompts.md",
+    "practice": "Associate a reviewed change with its actual commit hash.",
+    "output": "No new commits have been created."
+  },
+  {
+    "id": "U09",
+    "title": "Working application demo",
+    "objective": "Demonstrate real app interactions.",
+    "status": "Not Started",
+    "evidence": "Demo pending",
+    "dependencies": "Simulator run",
+    "location": "docs/pm-requirements/U09-application-demo.md",
+    "practice": "Run the app and capture actual navigation and interactions.",
+    "output": "New demo evidence pending."
+  },
+  {
+    "id": "U10",
+    "title": "Test execution",
+    "objective": "Run relevant automated tests and report results.",
+    "status": "Not Started",
+    "evidence": "Execution evidence pending",
+    "dependencies": "Implementation and test environment",
+    "location": "docs/pm-requirements/U10-test-execution.md",
+    "practice": "Run Jest and ESLint and capture the actual output.",
+    "output": "Feature test results pending."
+  },
+  {
+    "id": "U11",
+    "title": "Security review",
+    "objective": "Track authorized review evidence and findings.",
+    "status": "Blocked",
+    "evidence": "External review pending",
+    "dependencies": "Authorized reviewer",
+    "location": "docs/pm-requirements/U11-security-review.md",
+    "practice": "Record supplied review results and verification status.",
+    "output": "No review or scan results recorded."
+  },
+  {
+    "id": "U12",
+    "title": "Three bug fixes",
+    "objective": "Document genuine issues and verified fixes.",
+    "status": "Not Started",
+    "evidence": "Reproduction pending",
+    "dependencies": "Three reproducible issues",
+    "location": "docs/pm-requirements/U12-bug-fixes.md",
+    "practice": "Record reproduction, root cause, fix and regression test for each issue.",
+    "output": "No bugs claimed or fixes verified yet."
+  },
+  {
+    "id": "U13",
+    "title": "Refactoring and review",
+    "objective": "Improve maintainability and document five review points.",
+    "status": "Not Started",
+    "evidence": "Review pending",
+    "dependencies": "Source review and tests",
+    "location": "docs/pm-requirements/U13-refactoring-review.md",
+    "practice": "Document five substantive self-review points and any human feedback separately.",
+    "output": "Review and refactoring evidence pending."
+  },
+  {
+    "id": "U14",
+    "title": "New feature and tests",
+    "objective": "Deliver the approved AI Training feed.",
+    "status": "Blocked",
+    "evidence": "Specification pending approval",
+    "dependencies": "U06 approval, tests and push authorization",
+    "location": "docs/pm-requirements/U14-new-feature.md",
+    "practice": "Implement the feed after specification approval and verify on iPhone.",
+    "output": "Mobile feature awaits specification approval."
+  },
+  {
+    "id": "U15",
+    "title": "Final demo and rating",
+    "objective": "Present the evidence and collect manager feedback.",
+    "status": "Not Started",
+    "evidence": "Final submission pending",
+    "dependencies": "All deliverables and manager review",
+    "location": "docs/pm-requirements/U15-final-submission.md",
+    "practice": "Present the dashboard and repository links to Mahesh.",
+    "output": "Manager rating pending."
+  }
+]
