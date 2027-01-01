@@ -92,6 +92,12 @@ Then run the app:
 npm run ios
 ```
 
+To choose a simulator:
+
+```sh
+npm run ios -- --simulator "iPhone 17 Pro"
+```
+
 ## Project structure
 
 ```
