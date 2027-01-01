@@ -1,0 +1,16 @@
+
+> ReactNativeCLI@0.0.1 lint
+> eslint .
+
+
+/Users/sagarraval/Documents/Codex/2027-01-01/we-are-starting-an-ai-react/SR-ReactNativeCLI-Demo/src/screens/AdvancedScreen.tsx
+  22:23  error  'setSliderValue' is assigned a value but never used. Allowed unused elements of array destructuring must match /^_/u  @typescript-eslint/no-unused-vars
+  33:6   error  React Hook React.useEffect has a missing dependency: 'fadeAnim'. Either include it or remove the dependency array     react-hooks/exhaustive-deps
+
+/Users/sagarraval/Documents/Codex/2027-01-01/we-are-starting-an-ai-react/SR-ReactNativeCLI-Demo/src/screens/BasicScreen.tsx
+  61:46  warning  Inline style: { backgroundColor: '#FF6B6B' }  react-native/no-inline-styles
+  64:46  warning  Inline style: { backgroundColor: '#4ECDC4' }  react-native/no-inline-styles
+  67:46  warning  Inline style: { backgroundColor: '#45B7D1' }  react-native/no-inline-styles
+  70:46  warning  Inline style: { backgroundColor: '#FFA07A' }  react-native/no-inline-styles
+
+✖ 6 problems (2 errors, 4 warnings)

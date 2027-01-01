@@ -1,0 +1,10 @@
+
+> ReactNativeCLI@0.0.1 test
+> jest --runInBand --watchman=false --silent
+
+PASS __tests__/App.test.tsx
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        0.361 s, estimated 3 s
