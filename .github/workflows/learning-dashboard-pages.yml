@@ -2,8 +2,7 @@ name: Publish learning dashboard
 
 on:
   push:
-    branches: [feature/ai-react-native-learning]
-  workflow_dispatch:
+    branches: [main]
 
 permissions:
   contents: read
